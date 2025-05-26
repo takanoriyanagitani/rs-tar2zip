@@ -1,0 +1,36 @@
+[package]
+name = "rs-tar2zip"
+version = "0.1.0"
+edition = "2024"
+
+description = "Converts a tar file to a zip file"
+license = "Apache-2.0"
+documentation = "https://docs.rs/crate/rs-tar2zip/latest"
+repository = "https://github.com/takanoriyanagitani/rs-tar2zip"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "forbid"
+
+[dependencies.zip]
+version = "4.0.0"
+default-features = false
+features = [
+	"deflate",
+	"time",
+]
+
+[dependencies.time]
+version = "0.3.41"
+default-features = false
+features = [
+	"std",
+]
+
+[dependencies.tar]
+version = "0.4.44"
+default-features = false
+features = [
+]
