@@ -30,7 +30,7 @@ features = [
 ]
 
 [dependencies.tar]
-version = "0.4.44"
+version = "0.4.46"
 default-features = false
 features = [
 ]
